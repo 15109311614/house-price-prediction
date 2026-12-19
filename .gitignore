@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv*/
+*.csv
+*.log
+*.png
+eda_plots/
+preprocessing_plots/
+feature_importance_plots/
+predictions/
